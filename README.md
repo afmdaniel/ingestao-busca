@@ -121,6 +121,26 @@ Faça um fork do repositório para utilizar a estrutura abaixo: https://github.c
 └── README.md             # Instruções de execução
 ```
 
+## Pré-requisitos
+
+- Python 3.12 (o projeto não funciona com Python 3.14: algumas dependências fixadas no `requirements.txt` não têm pacote para essa versão)
+- Docker e Docker Compose
+- Chave de API da OpenAI ou do Google (Gemini)
+
+## Configuração do ambiente
+
+Com uv (instala o Python 3.12 automaticamente):
+
+    uv venv --python 3.12 .venv
+    source .venv/bin/activate
+    uv pip install -r requirements.txt
+
+Ou, com o Python 3.12 já instalado:
+
+    python3.12 -m venv venv
+    source venv/bin/activate
+    pip install -r requirements.txt
+
 ## VirtualEnv para Python
 
 Crie e ative um ambiente virtual antes de instalar dependências:
